@@ -1,0 +1,461 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="TtOoCc5Zsig5Bt7I7LQo">
+    <mxGraphModel dx="4975" dy="5338" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="HD5RfxU63SHjCJba2lGc-132" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-133" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;fillColor=light-dark(#F1F5F9,#F1F5F9);" target="HD5RfxU63SHjCJba2lGc-138">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-133" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#1A365D,#0284C7);strokeColor=none;fontColor=#FFFFFF;fontSize=10;" value="&lt;font style=&quot;font-size: 8px;&quot;&gt;S0 Заставка (2,5 с)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="180" x="215.04" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-134" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="Інформаційна структура (ІА) та карта переходів гри &quot;The Broken Light&quot;" vertex="1">
+          <mxGeometry height="30" width="430.04" x="90.02" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-135" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-138" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;fillColor=light-dark(#F1F5F9,#F1F5F9);" target="HD5RfxU63SHjCJba2lGc-141">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-136" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-138" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;fillColor=light-dark(#F1F5F9,#F1F5F9);" target="HD5RfxU63SHjCJba2lGc-139">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-137" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-138" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;fillColor=light-dark(#F1F5F9,#F1F5F9);" target="HD5RfxU63SHjCJba2lGc-142">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-138" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#1A365D,#0284C7);strokeColor=none;fontColor=#FFFFFF;fillStyle=auto;fontSize=10;" value="&lt;font style=&quot;font-size: 8px;&quot;&gt;S1 Головне меню&lt;/font&gt;&lt;div&gt;&lt;span style=&quot;font-size: 8px; background-color: transparent; color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));&quot;&gt;(точка входу, хаб)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="180" x="215.04000000000002" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-139" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#0284C7,#0284C7);strokeColor=none;fontColor=#FFFFFF;fillStyle=auto;fontSize=10;" value="&lt;font style=&quot;font-size: 8px;&quot;&gt;S3 Ігровий процес&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;(Start)&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="180" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-140" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-141" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-146">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-141" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#0284C7,#0284C7);strokeColor=none;fontColor=#FFFFFF;fillStyle=auto;fontSize=10;" value="&lt;font style=&quot;font-size: 8px;&quot;&gt;S2 Налаштування&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;(Options)&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="180" x="215.04" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-142" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#0284C7,#0284C7);strokeColor=none;fontColor=#FFFFFF;fillStyle=auto;fontSize=10;" value="&lt;font style=&quot;font-size: 8px;&quot;&gt;S7 Підтвердження&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;(Exit game)&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="180" x="420" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-143" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#F1F5F9,#F1F5F9);strokeColor=light-dark(#cbd5e1, #ededed);fontColor=#000000;fillStyle=auto;fontSize=10;" value="&lt;span style=&quot;font-size: 8px;&quot;&gt;S4 Пауза&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="135" x="45" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-144" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#F1F5F9,#F1F5F9);strokeColor=light-dark(#cbd5e1, #ededed);fontColor=#000000;fillStyle=auto;fontSize=10;" value="&lt;span style=&quot;font-size: 8px;&quot;&gt;S5 Підказка&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="135" x="45" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-145" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#F1F5F9,#F1F5F9);strokeColor=light-dark(#cbd5e1, #ededed);fontColor=#000000;fillStyle=auto;fontSize=10;" value="&lt;span style=&quot;font-size: 8px;&quot;&gt;S6 Екран поразки&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="135" x="45" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-146" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#F1F5F9,#F1F5F9);strokeColor=light-dark(#cbd5e1, #ededed);fontColor=#000000;fillStyle=auto;fontSize=10;" value="&lt;span style=&quot;font-size: 8px;&quot;&gt;Гра&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="135" x="260.03999999999996" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-147" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#F1F5F9,#F1F5F9);strokeColor=light-dark(#cbd5e1, #ededed);fontColor=#000000;fillStyle=auto;fontSize=10;" value="&lt;span style=&quot;font-size: 8px;&quot;&gt;Відображення&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="135" x="260.04" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-148" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#F1F5F9,#F1F5F9);strokeColor=light-dark(#cbd5e1, #ededed);fontColor=#000000;fillStyle=auto;fontSize=10;" value="&lt;span style=&quot;font-size: 8px;&quot;&gt;Звук&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="135" x="260.04" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-149" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-141" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-147">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="240" y="360" as="sourcePoint" />
+            <mxPoint x="283" y="387" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-150" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-141" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-148">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="240" y="440" as="sourcePoint" />
+            <mxPoint x="283" y="467" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-151" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-139" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-143">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="380" as="sourcePoint" />
+            <mxPoint x="43" y="407" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-152" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-139" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-144">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="380" as="sourcePoint" />
+            <mxPoint x="83" y="407" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-153" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-139" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-145">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="410" as="sourcePoint" />
+            <mxPoint x="83" y="437" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-154" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#F1F5F9,#F1F5F9);strokeColor=light-dark(#cbd5e1, #ededed);fontColor=#000000;fillStyle=auto;fontSize=10;" value="&lt;span style=&quot;font-size: 8px;&quot;&gt;Підтвердити&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="135" x="465" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-155" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#F1F5F9,#F1F5F9);strokeColor=light-dark(#cbd5e1, #ededed);fontColor=#000000;fillStyle=auto;fontSize=10;" value="&lt;span style=&quot;font-size: 8px;&quot;&gt;Скасувати&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="135" x="465" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-156" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-142" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-154">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="440" y="390" as="sourcePoint" />
+            <mxPoint x="483" y="417" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-157" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-142" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-155">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="370" as="sourcePoint" />
+            <mxPoint x="503" y="397" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-158" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#F1F5F9,#F1F5F9);strokeColor=light-dark(#cbd5e1, #ededed);fontColor=#000000;fillStyle=auto;fontSize=10;" value="&lt;span style=&quot;font-size: 8px;&quot;&gt;Доступність&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="135" x="260.04" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-159" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-141" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-158">
+          <mxGeometry relative="1" x="0.4117" as="geometry">
+            <mxPoint x="220" y="450" as="sourcePoint" />
+            <mxPoint x="263" y="557" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-160" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-143" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;dashed=1;" target="HD5RfxU63SHjCJba2lGc-141">
+          <mxGeometry relative="1" x="0.1429" as="geometry">
+            <Array as="points">
+              <mxPoint x="195" y="375" />
+              <mxPoint x="195" y="330" />
+            </Array>
+            <mxPoint x="210" y="370" as="sourcePoint" />
+            <mxPoint x="253" y="477" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-161" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;">
+          <mxGeometry relative="1" x="-0.2857" as="geometry">
+            <mxPoint y="550" as="sourcePoint" />
+            <mxPoint x="40" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-162" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=10;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;ієрархія&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="52.5" x="40" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-163" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;dashed=1;">
+          <mxGeometry relative="1" x="-0.95" as="geometry">
+            <Array as="points">
+              <mxPoint x="120" y="549.5" />
+            </Array>
+            <mxPoint x="120" y="549.5" as="sourcePoint" />
+            <mxPoint x="160" y="549.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-164" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=10;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;додатковий вхід: Options з паузи&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="165.04" x="160" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-165" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-166" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-170">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-166" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="S0 Заставка (2,5 с)" vertex="1">
+          <mxGeometry height="60" width="210" x="-30.003333333333103" y="784.0033333333334" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-167" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-168" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-166">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-168" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Запуск гри" vertex="1">
+          <mxGeometry height="57" width="120" x="14.996666666666897" y="683.0033333333334" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-169" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-170" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-173">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-170" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="S1 Головне меню" vertex="1">
+          <mxGeometry height="60" width="210" x="-30.003333333333103" y="888.0033333333334" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-171" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-173" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-175">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-172" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-173" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-178">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-173" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Потрібно змінити налаштування?" vertex="1">
+          <mxGeometry height="118" width="210" x="-30.003333333333103" y="992.0033333333336" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-174" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-175" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-177">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-175" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="S2 Options&lt;div&gt;вкладка → зміна параметра&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="210" x="259.9966666666669" y="1021.0033333333336" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-176" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-177" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="HD5RfxU63SHjCJba2lGc-178">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="226.3566666666668" y="1266.7633333333335" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-177" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Автозбереження (до 100 мс)" vertex="1">
+          <mxGeometry height="60" width="210" x="259.9966666666669" y="1154.0033333333336" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-178" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Вибір &quot;Start&quot;" vertex="1">
+          <mxGeometry height="60" width="210" x="-30.003333333333103" y="1154.0033333333336" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-179" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Так" vertex="1">
+          <mxGeometry height="30" width="60" x="183.9966666666669" y="1027.0033333333336" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-180" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Ні" vertex="1">
+          <mxGeometry height="30" width="60" x="60.9966666666669" y="1114.0033333333336" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-181" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Назад до S1" vertex="1">
+          <mxGeometry height="30" width="60" x="189.9966666666669" y="1154.0033333333336" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-182" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-184" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-187">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-183" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-184" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-189">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-184" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Є збережений прогрес?" vertex="1">
+          <mxGeometry height="118" width="210" x="-30.003333333333103" y="1257.0033333333336" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-185" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-178" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-184">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="74.4966666666669" y="1214.0033333333336" as="sourcePoint" />
+            <mxPoint x="74.4966666666669" y="1258.0033333333336" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-186" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-187" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-191">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-187" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="S2 Options&lt;div&gt;вкладка → зміна параметра&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="210" x="259.9966666666669" y="1286.0033333333336" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-188" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-189" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-191">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-189" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="S2 Options&lt;div&gt;вкладка → зміна параметра&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="210" x="-30.003333333333103" y="1418.0033333333336" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-190" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-191" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-192">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-191" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="S2 Options&lt;div&gt;вкладка → зміна параметра&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="210" x="-30.003333333333103" y="1521.0033333333336" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-192" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Кінець" vertex="1">
+          <mxGeometry height="57" width="120" x="14.996666666666897" y="1624.0033333333336" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-193" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Так" vertex="1">
+          <mxGeometry height="30" width="60" x="183.9966666666669" y="1290.0033333333336" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-194" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Ні" vertex="1">
+          <mxGeometry height="30" width="60" x="60.9966666666669" y="1378.0033333333336" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-195" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-196" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-200">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-196" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="S3 Ігровий процес (бій)" vertex="1">
+          <mxGeometry height="60" width="210" x="739.9985714285706" y="771.0042857142853" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-197" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-198" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-196">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-198" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Гравець у бою" vertex="1">
+          <mxGeometry height="57" width="120" x="784.9985714285706" y="670.0042857142853" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-199" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-200" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-203">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-200" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="S6 Екран поразки&lt;div&gt;причина + умова середовища&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="210" x="739.9985714285706" y="875.0042857142853" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-201" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-203" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-205">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-202" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-203" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-206">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-203" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Повторна поразка від того ж ворога?" vertex="1">
+          <mxGeometry height="118" width="210" x="739.9985714285706" y="979.0042857142853" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-204" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-205" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-206">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1134.9985714285706" y="1141.0042857142853" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-205" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Порада в тексті&lt;div&gt;зменшити складність&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="210" x="1029.9985714285706" y="1008.0042857142853" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-206" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Дія: &quot;Try again&quot;" vertex="1">
+          <mxGeometry height="60" width="210" x="739.9985714285706" y="1141.0042857142853" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-207" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Так" vertex="1">
+          <mxGeometry height="30" width="60" x="953.9985714285706" y="1014.0042857142853" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-208" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Ні" vertex="1">
+          <mxGeometry height="30" width="60" x="830.9985714285706" y="1101.0042857142853" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-209" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Назад до S1" vertex="1">
+          <mxGeometry height="30" width="60" x="959.9985714285706" y="1141.0042857142853" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-210" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-212" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-215">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-211" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-212" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-217">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-212" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Є контрольна точка?" vertex="1">
+          <mxGeometry height="118" width="210" x="739.9985714285706" y="1244.0042857142853" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-213" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-206" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-212">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="844.4985714285706" y="1201.0042857142853" as="sourcePoint" />
+            <mxPoint x="844.4985714285706" y="1245.0042857142853" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-214" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-215" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-219">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-215" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Поява біля контрольної точки" vertex="1">
+          <mxGeometry height="60" width="210" x="1029.9985714285706" y="1273.0042857142853" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-216" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-217" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-219">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-217" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Початок локації" vertex="1">
+          <mxGeometry height="60" width="210" x="739.9985714285706" y="1405.0042857142853" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-218" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-219" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-220">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-219" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="S3 Бій відновлено&lt;div&gt;без заставки та меню&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="210" x="739.9985714285706" y="1508.0042857142853" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-220" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Кінець" vertex="1">
+          <mxGeometry height="57" width="120" x="784.9985714285706" y="1611.0042857142853" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-221" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Так" vertex="1">
+          <mxGeometry height="30" width="60" x="953.9985714285706" y="1277.0042857142853" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-222" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Ні" vertex="1">
+          <mxGeometry height="30" width="60" x="830.9985714285706" y="1365.0042857142853" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-223" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="здоров&#39;я = 0, автоматично" vertex="1">
+          <mxGeometry height="30" width="149" x="855.9985714285706" y="838.0042857142853" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-224" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-225" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-229">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-225" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="S3 Ігровий процес" vertex="1">
+          <mxGeometry height="60" width="210" x="1489.9975757575755" y="918.500303030303" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-226" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-227" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-225">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-227" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Початок" vertex="1">
+          <mxGeometry height="57" width="120" x="1534.9975757575755" y="817.500303030303" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-228" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-229" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-233">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1594.9975757575755" y="1124.500303030303" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-229" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="S4 Пауза" vertex="1">
+          <mxGeometry height="60" width="210" x="1489.9975757575755" y="1022.500303030303" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-230" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Esc / Start" vertex="1">
+          <mxGeometry height="30" width="149" x="1605.9975757575755" y="985.500303030303" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-231" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&quot;Exit to menu&quot;" vertex="1">
+          <mxGeometry height="30" width="149" x="1605.9975757575755" y="1089.500303030303" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-232" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-233" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-234">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-233" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Автозбереження&lt;div&gt;індикатор &quot;Прогрес збережено&quot;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="210" x="1489.9975757575755" y="1125.500303030303" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-234" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="S1 Головне меню" vertex="1">
+          <mxGeometry height="60" width="210" x="1489.9975757575755" y="1229.500303030303" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-235" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="автоматично" vertex="1">
+          <mxGeometry height="30" width="149" x="1605.9975757575755" y="1192.500303030303" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-236" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="S7 Підтвердження виходу&lt;div&gt;показує стан збереження&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="210" x="1489.9975757575755" y="1333.500303030303" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-237" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-234" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-236">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1594.9975757575755" y="1289.500303030303" as="sourcePoint" />
+            <mxPoint x="1594.9975757575755" y="1333.500303030303" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-238" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Застосунок закрито" vertex="1">
+          <mxGeometry height="57" width="120" x="1534.9975757575755" y="1437.500303030303" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-239" edge="1" parent="1" source="HD5RfxU63SHjCJba2lGc-236" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" target="HD5RfxU63SHjCJba2lGc-238">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1594.9975757575755" y="1393.500303030303" as="sourcePoint" />
+            <mxPoint x="1594.9975757575755" y="1437.500303030303" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-240" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&quot;Exit game&quot;" vertex="1">
+          <mxGeometry height="30" width="149" x="1605.9975757575755" y="1296.500303030303" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-241" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&quot;Підтвердити&quot;" vertex="1">
+          <mxGeometry height="30" width="149" x="1605.9975757575755" y="1400.500303030303" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-242" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontStyle=1" value="Empty State" vertex="1">
+          <mxGeometry height="30" width="103" x="1101.994242424242" y="122.99727272727253" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-243" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=5;strokeColor=light-dark(#86888A,#9DA0A3);" value="" vertex="1">
+          <mxGeometry height="288" width="188" x="1059.494242424242" y="157.99727272727253" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-244" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=default;dashed=1;" value="Іконка" vertex="1">
+          <mxGeometry height="60" width="60" x="1123.494242424242" y="185.99727272727253" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-245" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="&lt;b&gt;Збережень не знайдено&lt;/b&gt;" vertex="1">
+          <mxGeometry height="49" width="108" x="1099.494242424242" y="256.9972727272725" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-246" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=12;fontStyle=0" value="&lt;span&gt;Починаємо нову гру&lt;/span&gt;" vertex="1">
+          <mxGeometry height="49" width="120" x="1093.494242424242" y="310.9972727272725" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-247" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=48;strokeColor=light-dark(#86888A,#9DA0A3);" value="" vertex="1">
+          <mxGeometry height="17" width="167" x="1069.994242424242" y="396.9972727272725" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-248" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=12;fontStyle=0" value="&lt;span&gt;автоперехід за 1,5 с&lt;/span&gt;" vertex="1">
+          <mxGeometry height="21" width="120" x="1093.494242424242" y="413.9972727272725" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-249" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontStyle=1" value="Error State" vertex="1">
+          <mxGeometry height="30" width="103" x="1332.494242424242" y="122.99727272727253" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-250" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=5;strokeColor=#b85450;fillColor=#F8E9E9;" value="" vertex="1">
+          <mxGeometry height="288" width="188" x="1289.994242424242" y="157.99727272727253" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-251" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#B85450;dashed=1;" value="Іконка" vertex="1">
+          <mxGeometry height="60" width="60" x="1353.994242424242" y="185.99727272727253" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-252" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#F8E9E9;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#000000;" value="&lt;b&gt;Прогрес не збережено&lt;/b&gt;" vertex="1">
+          <mxGeometry height="49" width="108" x="1329.994242424242" y="256.9972727272725" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-253" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#F8E9E9;align=center;verticalAlign=middle;rounded=0;fontSize=12;fontStyle=0;fontColor=#000000;" value="&lt;span&gt;Не вдалося записати (немає місця на диску)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="49" width="120" x="1323.994242424242" y="305.9972727272725" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-254" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=9;strokeColor=light-dark(#B85450,#9DA0A3);" value="Спробувати ще раз" vertex="1">
+          <mxGeometry height="30" width="136" x="1315.994242424242" y="365.9972727272725" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-255" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontStyle=1" value="Нетипова дія" vertex="1">
+          <mxGeometry height="30" width="108" x="1562.994242424242" y="122.99727272727253" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-256" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=5;strokeColor=#6c8ebf;fillColor=#ECF2FC;" value="" vertex="1">
+          <mxGeometry height="288" width="188" x="1522.994242424242" y="157.99727272727253" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-257" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#6C8EBF;dashed=1;" value="Іконка" vertex="1">
+          <mxGeometry height="60" width="60" x="1586.994242424242" y="185.99727272727253" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-258" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="&lt;b&gt;Геймпад відключено&lt;/b&gt;" vertex="1">
+          <mxGeometry height="49" width="108" x="1562.994242424242" y="256.9972727272725" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-259" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=9;strokeColor=light-dark(#B85450,#9DA0A3);" value="Продовжити без збереження" vertex="1">
+          <mxGeometry height="30" width="136" x="1315.994242424242" y="404.9972727272725" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-260" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=12;fontStyle=0" value="&lt;span&gt;Гру поставлено на паузу&lt;/span&gt;" vertex="1">
+          <mxGeometry height="49" width="120" x="1556.994242424242" y="312.9972727272725" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-261" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=12;fontStyle=0" value="&lt;span&gt;Підключіть геймпад або натисніть будь-яку клавішу&lt;/span&gt;" vertex="1">
+          <mxGeometry height="49" width="115" x="1559.494242424242" y="385.9972727272725" as="geometry" />
+        </mxCell>
+        <mxCell id="HD5RfxU63SHjCJba2lGc-262" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontStyle=1" value="Проєктування нетипових станів інтерфейсу" vertex="1">
+          <mxGeometry height="30" width="665" x="1045.994242424242" y="79.99727272727253" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
