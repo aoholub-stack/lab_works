@@ -17,7 +17,7 @@
 | Файл | Вміст |
 | --- | --- |
 | `README.md` | Цей опис |
-| `The_Broken_Light_Hi-Fi.fig` | Експорт файлу Figma |
+| `The Broken Light - Practice 05.fig` | Експорт файлу Figma |
 | `Overview_Hi-Fi_prototype.png` | Огляд екранів Hi-Fi прототипу та карти переходів |
 | `Component_States.png` | Стани компонентів |
 | `KLM_calculations.xlsx` | Розрахунки KLM для двох задач із формулами |
